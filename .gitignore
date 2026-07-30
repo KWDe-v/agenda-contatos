@@ -1,0 +1,13 @@
+# Executaveis
+*.exe
+*.out
+programa
+build/
+
+# Arquivos objeto
+*.o
+*.obj
+
+# Editor / Sistema
+.vscode/
+.DS_Store
